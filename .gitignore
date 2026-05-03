@@ -1,0 +1,25 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.egg-info/
+dist/
+build/
+
+# Virtual environment
+.venv/
+venv/
+env/
+
+# Logs y temporales
+*.log
+*.tmp
+parse_result.txt
+parse_debug.txt
+excel_debug.txt
+test_parse.py
+
+# IDE
+.vscode/
+.idea/
